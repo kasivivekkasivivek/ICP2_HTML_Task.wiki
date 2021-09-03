@@ -94,7 +94,7 @@ I have used various inline elements like
 
 ### image :- 
 
-img tag is used to place the image in the web page. I have used various images at appropriate locations to make the web page look better.
+img tag is used to place the image in the web page. I have used various images at appropriate locations to make the web page look better. The images that I have provided here are clickable images i.e when we click the image it gets redirected to the location of the image.
 <br>
 eg:- < img src= "url" alt=" alt-text" class="class-name" />
 <br>
