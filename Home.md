@@ -113,10 +113,11 @@ I have updated a relevant video on the web page which have various controls like
 
 eg:- 
 ![vidoe code ](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/video%20code%20ss.PNG)
+![embeded video image](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/main/source/images/embedded%20video%20ss.PNG)
 
 
 ![YouTube image output](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/video%20output.png)
-
+![embeded video output](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/main/source/images/embeded%20video%20output.PNG)
 
 
 
