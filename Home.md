@@ -8,7 +8,7 @@ This is my second ICP under the web and mobile application development class.
 ## TA's :- Khan, Muhammad Zubair and Alanazi, Ahmed
 
 ## HTML Task :- 
-### LIVE :-  
+### LIVE :-  https://icp2htmltask.ccbp.tech/
 
 This is a introduction to HTML and CSS task. So as a part of the task I have developed a static HTML page using various concepts of HTML like paragraph , Heading , Unorder list , Ordered List , div and Span tags, used block elements and inline elements and video holder.
 
