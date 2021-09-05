@@ -15,18 +15,18 @@ This is a introduction to HTML and CSS task. So as a part of the task I have dev
 
 So to demonstrate this skills I have learned I have developed a static COVID-19 web page using the concepts I have learnt. So below are the each block of the web page 
 
------------- whole image ------------
+![Image of whole web page](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/whole%20web%20image.PNG)
 ### Paragraph :- 
 
 In html we use < p > Text < /p > a block element to display text as paragraph. Below is the example of a paragraph tag.
 <br><br>
 eg:- < p > Coronaviruses are a family of viruses that can cause respiratory illness in humans. < /p > <br>
 
------ paragraph image --------------------
+![Paragraph HTML code ](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/paragraph%20tag.PNG)
 
 output of paragraph tag :- <br>
 
-------------- output para ----------------------
+![Output of paragraph tag](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/output%20para.PNG)
 
 ### Heading :- 
 
@@ -34,43 +34,44 @@ Heading is one of the most common tags in HTML, where we use to represent the te
 <br><br>
 eg:-< h1 > Welcome to the Web and Mobile Programming class < /h1 >
 
---------------- heading image ------------------------
+![Heading HTML tag](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/heading%20tag%20ss.PNG)
 
 output of heading tag :- 
 
------------- heading 1 ss ------------
-------------heading 2 ss ---------------
+![Heading Tag Output](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/heading%20ss%201.PNG)
+
+![Heading output image](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/heading%20ss%202.PNG)
 
 ### Unordered List and Ordered List:- 
 
 To display the text in list format we mainly have ordered list and unordered list. We can display the text in the a specific order using ordered list i.e in a numeric order , alphabetical  order or roman order etc. And similarly list in  unordered format using various shapes like circle , square , disc etc.
 
 eg:- ordered List <br>
--------- code image of ordered list ----------------------
+
+![Ordered list code](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/order%20list%20code.PNG)
 
 eg:- unordered list <br>
------------code image of unordered list ---------
+
+![Unordered list code](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/unordered%20list%20code.PNG)
 
 output of ordered list and unordered list 
 
-------------- out put of ol and ul ---------
+![Output of ordered list and unordered list](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/output%20of%20ol%20and%20ul.PNG)
 
 ### div :- 
 The div tag is known as Division tag in HTML. The div tag is used to make divisions of content on the web page. The div tag has both opening and ending as below example. <br>
 eg :-  < div > container content < /div >
-<br>
-------------------- image of div tag -----------
+![div tag code](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/div%20tag%20code.PNG)
 
 ### Span tag :- 
 The <span> an inline tag which is used to mark up a part of a text, or a part of a document.
 
 eg :- < h1 > symptoms  of < span class="covid-span" >COVID-19 < /span > < /h1 >
-
---------------- image of span tag code ------------------ 
+![Span tag code](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/spam%20tag%20code.PNG) 
 <br>
 output when we use a spam 
 <br>
------------------------ spam tag output -------------
+![Span tag output](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/spam%20output.PNG)
 
 ### block elements :- 
 
@@ -98,12 +99,13 @@ img tag is used to place the image in the web page. I have used various images a
 <br>
 eg:- < img src= "url" alt=" alt-text" class="class-name" />
 <br>
------------ image code ss -------------
+![Image code ](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/image%20code%20ss.PNG)
 <br>
 output on webpage when I have used img tag
----------------- image ss 1---------------
---------- image ss 2 -----------------
 
+![image output 1](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/image%20ss%201.PNG)
+
+![Image output 2](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/image%20ss%202.PNG)
 
 
 ### video :- 
@@ -111,8 +113,10 @@ output on webpage when I have used img tag
 I have updated a relevant video on the web page which have various controls like play , pause , move forward , move backward , audio options etc.
 
 eg:- 
-------------- video code ss ---------------
------------ video output ss ------------
+![vidoe code ](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/video%20code%20ss.PNG)
+
+
+![YouTube image output](https://github.com/kasivivekkasivivek/ICP2_HTML_Task/blob/master/source/images/video%20output.png)
 
 
 
